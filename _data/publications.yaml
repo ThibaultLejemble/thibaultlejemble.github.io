@@ -1,3 +1,8 @@
+- title: "Direct least-squares quadric fitting to 3D oriented points for point cloud processing"
+  authors: "T Lejemble, L Arnal--Anger, L Barthe, N Mellado"
+  journal: "Computers & Graphics"
+  year: 2026
+  pdf: lejemble2026direct.pdf
 - title: "Survey on differential estimators for 3d point clouds"
   authors: "L Arnal--Anger, T Lejemble, D Coeurjolly, L Barthe, N Mellado"
   journal: "Computer Graphics Forum"
